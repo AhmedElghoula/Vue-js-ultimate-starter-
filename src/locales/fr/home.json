@@ -1,0 +1,35 @@
+{
+  "common": {
+    "welcome": "Bienvenue"
+  },
+  "home": {
+    "title": "Modèle de Démarrage Vue 3",
+    "subtitle": "Un modèle prêt pour la production avec i18n, routage, gestion d'état et framework UI",
+    "configuration": "Aperçu de la Configuration",
+    "quickstart": "Guide de Démarrage Rapide",
+    "i18n": {
+      "title": "Internationalisation (i18n)",
+      "description": "Support multilingue avec Vue I18n. Détection automatique de la langue, localisation des routes et préférences utilisateur persistantes."
+    },
+    "routing": {
+      "title": "Routage Localisé",
+      "description": "Système de routage intelligent avec préfixes de langue, chargement différé et assistants de navigation personnalisés."
+    },
+    "state": {
+      "title": "Gestion d'État",
+      "description": "Stores Pinia avec support TypeScript pour une gestion d'état évolutive."
+    },
+    "ui": {
+      "title": "Framework UI",
+      "description": "Bibliothèque de composants PrimeVue avec thème Aura, fournissant plus de 90 composants prêts à l'emploi."
+    },
+    "http": {
+      "title": "Client HTTP",
+      "description": "Instance Axios pré-configurée avec intercepteurs pour la communication API."
+    },
+    "structure": {
+      "title": "Structure du Projet",
+      "description": "Architecture modulaire bien organisée suivant les meilleures pratiques Vue 3."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "common": {
+    "welcome": "Welcome"
+  },
+  "home": {
+    "title": "Vue 3 Starter Template",
+    "subtitle": "A production-ready starter with i18n, routing, state management, and UI framework",
+    "configuration": "Configuration Overview",
+    "quickstart": "Quick Start Guide",
+    "i18n": {
+      "title": "Internationalization (i18n)",
+      "description": "Multi-language support with Vue I18n. Automatic locale detection, route localization, and persistent user preferences."
+    },
+    "routing": {
+      "title": "Localized Routing",
+      "description": "Smart routing system with locale prefixes, lazy loading, and custom navigation helpers."
+    },
+    "state": {
+      "title": "State Management",
+      "description": "Pinia stores with TypeScript support for scalable state management."
+    },
+    "ui": {
+      "title": "UI Framework",
+      "description": "PrimeVue component library with Aura theme, providing 90+ ready-to-use components."
+    },
+    "http": {
+      "title": "HTTP Client",
+      "description": "Pre-configured Axios instance with interceptors for API communication."
+    },
+    "structure": {
+      "title": "Project Structure",
+      "description": "Well-organized modular architecture following Vue 3 best practices."
+    }
+  }
+}
